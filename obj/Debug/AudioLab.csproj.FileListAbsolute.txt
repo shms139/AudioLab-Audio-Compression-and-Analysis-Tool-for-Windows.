@@ -1,0 +1,77 @@
+D:\multi project\winForm\AudioLab\bin\Debug\AudioLab.exe.config
+D:\multi project\winForm\AudioLab\bin\Debug\AudioLab.exe
+D:\multi project\winForm\AudioLab\bin\Debug\AudioLab.pdb
+D:\multi project\winForm\AudioLab\bin\Debug\Microsoft.Win32.Registry.dll
+D:\multi project\winForm\AudioLab\bin\Debug\NAudio.Asio.dll
+D:\multi project\winForm\AudioLab\bin\Debug\NAudio.Core.dll
+D:\multi project\winForm\AudioLab\bin\Debug\NAudio.dll
+D:\multi project\winForm\AudioLab\bin\Debug\NAudio.Midi.dll
+D:\multi project\winForm\AudioLab\bin\Debug\NAudio.Wasapi.dll
+D:\multi project\winForm\AudioLab\bin\Debug\NAudio.WinForms.dll
+D:\multi project\winForm\AudioLab\bin\Debug\NAudio.WinMM.dll
+D:\multi project\winForm\AudioLab\bin\Debug\System.Buffers.dll
+D:\multi project\winForm\AudioLab\bin\Debug\System.Memory.dll
+D:\multi project\winForm\AudioLab\bin\Debug\System.Numerics.Vectors.dll
+D:\multi project\winForm\AudioLab\bin\Debug\System.Resources.Extensions.dll
+D:\multi project\winForm\AudioLab\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\multi project\winForm\AudioLab\bin\Debug\System.Security.AccessControl.dll
+D:\multi project\winForm\AudioLab\bin\Debug\System.Security.Principal.Windows.dll
+D:\multi project\winForm\AudioLab\bin\Debug\Microsoft.Win32.Registry.xml
+D:\multi project\winForm\AudioLab\bin\Debug\NAudio.xml
+D:\multi project\winForm\AudioLab\bin\Debug\NAudio.Asio.xml
+D:\multi project\winForm\AudioLab\bin\Debug\NAudio.Core.xml
+D:\multi project\winForm\AudioLab\bin\Debug\NAudio.Midi.xml
+D:\multi project\winForm\AudioLab\bin\Debug\NAudio.Wasapi.xml
+D:\multi project\winForm\AudioLab\bin\Debug\NAudio.WinForms.xml
+D:\multi project\winForm\AudioLab\bin\Debug\NAudio.WinMM.xml
+D:\multi project\winForm\AudioLab\bin\Debug\System.Buffers.xml
+D:\multi project\winForm\AudioLab\bin\Debug\System.Memory.xml
+D:\multi project\winForm\AudioLab\bin\Debug\System.Numerics.Vectors.xml
+D:\multi project\winForm\AudioLab\bin\Debug\System.Resources.Extensions.xml
+D:\multi project\winForm\AudioLab\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\multi project\winForm\AudioLab\bin\Debug\System.Security.AccessControl.xml
+D:\multi project\winForm\AudioLab\bin\Debug\System.Security.Principal.Windows.xml
+D:\multi project\winForm\AudioLab\obj\Debug\AudioLab.csproj.AssemblyReference.cache
+D:\multi project\winForm\AudioLab\obj\Debug\AudioLab.Form1.resources
+D:\multi project\winForm\AudioLab\obj\Debug\AudioLab.Properties.Resources.resources
+D:\multi project\winForm\AudioLab\obj\Debug\AudioLab.csproj.GenerateResource.cache
+D:\multi project\winForm\AudioLab\obj\Debug\AudioLab.csproj.CoreCompileInputs.cache
+D:\multi project\winForm\AudioLab\obj\Debug\AudioLab.csproj.CopyComplete
+D:\multi project\winForm\AudioLab\obj\Debug\AudioLab.exe
+D:\multi project\winForm\AudioLab\obj\Debug\AudioLab.pdb
+D:\multi project\winForm\AudioLab\bin\Debug\AudioLab.exe.manifest
+D:\multi project\winForm\AudioLab\bin\Debug\AudioLab.application
+D:\multi project\winForm\AudioLab\obj\Debug\AudioLab.exe.manifest
+D:\multi project\winForm\AudioLab\obj\Debug\AudioLab.application
+C:\Users\Admin\Desktop\AudioLab\bin\Debug\AudioLab.exe.config
+C:\Users\Admin\Desktop\AudioLab\bin\Debug\AudioLab.exe.manifest
+C:\Users\Admin\Desktop\AudioLab\bin\Debug\AudioLab.application
+C:\Users\Admin\Desktop\AudioLab\bin\Debug\AudioLab.exe
+C:\Users\Admin\Desktop\AudioLab\bin\Debug\AudioLab.pdb
+C:\Users\Admin\Desktop\AudioLab\bin\Debug\Microsoft.Win32.Registry.xml
+C:\Users\Admin\Desktop\AudioLab\bin\Debug\NAudio.xml
+C:\Users\Admin\Desktop\AudioLab\bin\Debug\NAudio.Asio.xml
+C:\Users\Admin\Desktop\AudioLab\bin\Debug\NAudio.Core.xml
+C:\Users\Admin\Desktop\AudioLab\bin\Debug\NAudio.Midi.xml
+C:\Users\Admin\Desktop\AudioLab\bin\Debug\NAudio.Wasapi.xml
+C:\Users\Admin\Desktop\AudioLab\bin\Debug\NAudio.WinForms.xml
+C:\Users\Admin\Desktop\AudioLab\bin\Debug\NAudio.WinMM.xml
+C:\Users\Admin\Desktop\AudioLab\bin\Debug\System.Buffers.xml
+C:\Users\Admin\Desktop\AudioLab\bin\Debug\System.Memory.xml
+C:\Users\Admin\Desktop\AudioLab\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Admin\Desktop\AudioLab\bin\Debug\System.Resources.Extensions.xml
+C:\Users\Admin\Desktop\AudioLab\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Admin\Desktop\AudioLab\bin\Debug\System.Security.AccessControl.xml
+C:\Users\Admin\Desktop\AudioLab\bin\Debug\System.Security.Principal.Windows.xml
+C:\Users\Admin\Desktop\AudioLab\obj\Debug\AudioLab.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\AudioLab\obj\Debug\AudioLab.Form1.resources
+C:\Users\Admin\Desktop\AudioLab\obj\Debug\AudioLab.Properties.Resources.resources
+C:\Users\Admin\Desktop\AudioLab\obj\Debug\AudioLab.csproj.GenerateResource.cache
+C:\Users\Admin\Desktop\AudioLab\obj\Debug\AudioLab.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\AudioLab\obj\Debug\AudioLab.csproj.Fody.CopyLocal.cache
+C:\Users\Admin\Desktop\AudioLab\obj\Debug\AudioLab.csproj.Fody.RuntimeCopyLocal.cache
+C:\Users\Admin\Desktop\AudioLab\obj\Debug\AudioLab.exe.manifest
+C:\Users\Admin\Desktop\AudioLab\obj\Debug\AudioLab.application
+C:\Users\Admin\Desktop\AudioLab\obj\Debug\AudioLab.csproj.Up2Date
+C:\Users\Admin\Desktop\AudioLab\obj\Debug\AudioLab.exe
+C:\Users\Admin\Desktop\AudioLab\obj\Debug\AudioLab.pdb
